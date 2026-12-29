@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2D Contour Line Generation</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.7;
+}
+header {
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(135deg, #172554, #0f766e);
+}
+h1 {
+    font-size: clamp(28px, 5vw, 42px);
+}
+h2 {
+    color: #38bdf8;
+}
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px;
+}
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+.equation {
+    font-size: 32px;
+    text-align: center;
+    color: #2dd4bf;
+    padding: 20px;
+}
+img {
+    width: 100%;
+    border-radius: 12px;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+.algorithm {
+    background: #334155;
+    padding: 20px;
+    border-radius: 10px;
+}
+.button {
+    display: inline-block;
+    background: #0284c7;
+    color: white;
+    padding: 12px 22px;
+    margin: 8px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #020617;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <p>COMPUTATIONAL MATHEMATICS PROJECT</p>
+    <h1>2D Contour Line Generation</h1>
+    <p>Scientific Visualization Using C Programming</p>
+    <p>Developed by Anant Negi</p>
+
+    <a class="button"
+    href="https://github.com/anantnegi107-code/2D-CONTOUR-LINE-GENERATION">
+    View GitHub Repository
+    </a>
+</header>
+
+<div class="container">
+
+<section class="card">
+    <h2>Project Overview</h2>
+    <p>
+    This project generates two-dimensional contour lines
+    from mathematical scalar fields using numerical
+    methods and C programming.
+    </p>
+</section>
+
+<section class="card">
+    <h2>Mathematical Foundation</h2>
+    <div class="equation">f(x, y) = k</div>
+    <p>
+    A contour line connects points at which a scalar
+    function has the same constant value k.
+    </p>
+</section>
+
+<section class="card">
+    <h2>Algorithms Used</h2>
+    <div class="grid">
+
+        <div class="algorithm">
+            <h3>Ray Marching</h3>
+            <p>Sampling scalar field values along rays.</p>
+        </div>
+
+        <div class="algorithm">
+            <h3>Marching Squares</h3>
+            <p>Extracting contour segments from a 2D grid.</p>
+        </div>
+
+        <div class="algorithm">
+            <h3>Linear Interpolation</h3>
+            <p>Estimating contour intersection points.</p>
+        </div>
+
+        <div class="algorithm">
+            <h3>Bresenham's Algorithm</h3>
+            <p>Rendering line segments on a pixel grid.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="card">
+    <h2>Generated Contour Output</h2>
+    <img src="contours.png" alt="Generated contour lines">
+    <p>Output generated using the C program.</p>
+
+    <a class="button" href="contours.png" download>
+    Download Output
+    </a>
+
+    <a class="button" href="project.c" download>
+    Download C Source Code
+    </a>
+</section>
+
+<section class="card">
+    <h2>Applications</h2>
+    <ul>
+        <li>Scientific Visualization</li>
+        <li>Geographic Information Systems</li>
+        <li>Terrain Mapping</li>
+        <li>Computational Mathematics</li>
+        <li>Engineering Simulations</li>
+    </ul>
+</section>
+
+<section class="card">
+    <h2>Future Development</h2>
+    <ul>
+        <li>3D Isosurface Generation</li>
+        <li>Marching Cubes Algorithm</li>
+        <li>NVIDIA CUDA Acceleration</li>
+        <li>Warp-Level Parallel Computing</li>
+        <li>Real-Time Scientific Visualization</li>
+    </ul>
+</section>
+
+<section class="card">
+    <h2>About the Developer</h2>
+    <h3>Anant Negi</h3>
+    <p>B.Tech Mathematics and Computing</p>
+    <p>University of Petroleum and Energy Studies</p>
+</section>
+
+</div>
+
+<footer>
+    Developed by Anant Negi | 2026
+</footer>
+
+</body>
+</html>
